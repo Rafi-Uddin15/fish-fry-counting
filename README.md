@@ -1,6 +1,6 @@
 # Counting Fish Fry in a Tank the Model Has Never Seen
 
-[![CI](https://github.com/Rafi1523ewu/fish-fry-counting/actions/workflows/ci.yml/badge.svg)](https://github.com/Rafi1523ewu/fish-fry-counting/actions/workflows/ci.yml)
+[![CI](https://github.com/Rafi-Uddin15/fish-fry-counting/actions/workflows/ci.yml/badge.svg)](https://github.com/Rafi-Uddin15/fish-fry-counting/actions/workflows/ci.yml)
 
 Hatcheries count fry to set stocking density and watch for dead fry to catch disease early.
 Object detectors trained on the public Fish Fry Dataset report about 0.97 mAP50, but that
@@ -166,7 +166,7 @@ run) and BYOL self-supervised pre-training of the backbone, whose loss collapsed
 ## Usage
 
 ```bash
-git clone https://github.com/Rafi1523ewu/fish-fry-counting.git
+git clone https://github.com/Rafi-Uddin15/fish-fry-counting.git
 cd fish-fry-counting
 pip install -e ".[dev]"
 
